@@ -1,0 +1,33 @@
+/* A URL (Uniform Resource Locator) is the address of a unique resource on the internet. 
+It is one of the key mechanisms used by browsers to retrieve published resources, 
+such as HTML pages, CSS documents, images ,etc... */
+body{
+    height:3000px;
+}
+.demo{
+    /* width:60%;
+    height:1000px; */
+     color: white;
+    height:500px;
+    background-image:url('../img/bg.jpg');
+    background-color: red;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    background-attachment: scroll;
+    /* direction: rtl; */
+    /* letter-spacing: 20px; */
+    /* word-spacing: 10px; */
+    /* line-height:5; */
+    /* width: 30%;
+    text-align: center;
+    background-color: aquamarine;
+    text-transform: capitalize;
+    text-decoration: none overline line-through underline;
+    */
+    
+}
+span{
+    color: white;
+    background-color: rgb(5, 114, 31);
+}
