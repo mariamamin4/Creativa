@@ -1,0 +1,148 @@
+*{
+  perspective: 600px;
+}
+.row{
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.anim1 img{
+  width:200px;
+  height:200px;
+  animation: anim1 2s linear 2s 3  alternate forwards;
+}
+
+.anim2 img{
+  width:200px;
+  height:200px;
+  animation: anim2 3s ease-in  infinite  ;
+}
+
+
+.anim3 .load{
+  width:100px;
+  height:100px;
+  border-radius: 50%;
+  background:linear-gradient(rgb(255, 221, 0), rgb(255, 204, 0) );
+  position: relative;
+}
+.anim3 .load::before{
+  position: absolute;
+  content: "";
+  background-color:white;
+  clip-path: polygon(0% 0%, 0% 100%, 100% 50%);
+   width: 50px;
+  height: 50px;
+  top:25%;
+  left:0px;
+  animation: anim3 1s linear infinite alternate  ;
+
+}
+
+
+
+@keyframes anim1{
+ 0%{
+  transform: translate(0px,0px);
+  border-radius: 0px;
+
+
+ }
+ 25%{
+    transform: translateX(200px);
+    border-radius: 20px;
+     
+    
+ }
+ 50%{
+    transform: translate(200px,200px);
+    border-radius: 40px;
+ }
+ 75%{
+    transform: translate(0px,200px);
+    border-radius: 80px;
+ }
+ 100%{
+    transform: translate(0px,0px);
+    border-radius: 0px;
+ }
+}
+
+@keyframes anim2{
+  0%{
+    opacity: 1;
+  border-radius: 0%;
+  transform: translateY(0px);
+
+  }
+  20%{
+    opacity: 0.8;
+     border-radius: 20%;
+     transform: translateY(30px);
+ 
+  }
+  40%{
+    opacity: 0.6;
+     border-radius: 40%;
+       transform: translateY(60px);
+  
+  }
+  60%{
+    opacity: 0.4;
+     border-radius: 50%;
+       transform: translateY(90px);
+
+  }
+  80%{
+   opacity: 0.2;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+      transform: translateY(120px);
+
+  }
+ 100%{
+  opacity: 0;
+  border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    transform: translateY(150px);
+
+ }
+}
+
+@keyframes anim3{
+ 
+  0%{
+      top:25%;
+  left:0px;
+
+
+  }
+  25%{
+  top:25%;
+  left:-5px;
+
+  }
+  50%{
+      top:25%;
+  left:-5px;
+
+  }
+  75%{
+      top:25%;
+  left:-10px;
+
+  }
+  100%{
+      top:25%;
+  left:-15px;
+
+  }
+ 
+ 
+}
