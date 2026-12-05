@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: monospace;
+}
+a {
+  text-decoration: none;
+}
+
+/*start header-home section*/
+.header-home {
+  background-image: url(../img/download.jpg);
+  background-size: cover;
+  height: 650px;
+}
+
+.header-home nav {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 80%;
+  margin: auto;
+}
+.header-home nav #logo img {
+  width: 120px;
+}
+
+.header-home nav div {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+.header-home nav a {
+  font-weight: 600;
+  color: #fff;
+  font-size: 20px;
+  font-family: Times New Roman;
+}
+.header-home nav #logout-btn {
+  background-color: #ed7c6a;
+  border-radius: 5px;
+  padding: 6px 9px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.header-home .hero-content {
+  color: #fff;
+  background-color: #2ba7808b;
+  width: 300px;
+  margin: 100px 250px;
+  line-height: 1.5;
+  border-radius: 20px;
+  padding: 30px 15px 60px 30px;
+}
+.header-home .hero-content h2 {
+  font-size: 32px;
+  font-weight: lighter;
+  width: 80%;
+}
+
+/*end header-home section*/
+
+/*start about-home section*/
+.about-home h2 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 30px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-weight: lighter;
+}
+.about-home hr {
+  background-color: #ed7c6a;
+  height: 4px;
+  width: 210px;
+  margin: auto;
+  margin-bottom: 75px;
+  border: none;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 160px;
+  width: 70%;
+  margin: auto;
+  margin-bottom: 100px;
+}
+.about-content img {
+  width: 40%;
+}
+.about-content h3 {
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-weight: 200;
+  color: #2b9ea7;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+.about-content p {
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-size: 16px;
+  line-height: 1.6;
+  width: 90%;
+}
+/*end about-home section*/
+
+/*
+start affairs home section
+*/
+
+.affairs-home {
+  background:
+    url(../img/Path\ 62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+  background-size: cover;
+  height: 650px;
+}
+.affairs-home h2 {
+  color: #fff;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-size: 30px;
+  float: inline-end;
+  margin-right: 35%;
+  margin-bottom: 90px;
+}
+.affairs-content {
+  display: flex;
+  justify-content: space-around;
+  width: 80%;
+  margin: 180px auto;
+  gap: 50px;
+}
+.affairs-item {
+  background-color: #fff;
+  padding: 20px 15px;
+  border-radius: 10px;
+  height: 360px;
+  width: 23%;
+}
+.affairs-item img {
+  width: 100%;
+  height: 200px;
+}
+.affairs-item h4 {
+  color: #2b9ea7;
+  margin: 12px 0;
+  font-size: 20px;
+  font-weight: lighter;
+  font-family: "Times New Roman", Times, serif;
+  letter-spacing: 1px;
+}
+.affairs-item p {
+  color: rgba(0, 0, 0, 0.534);
+  text-align: center;
+  line-height: 1.3;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+}
+
+/*end affairs-home section*/
+
+/* start doctors home section*/
+.doctors-home {
+  display: flex;
+  width: 90%;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  gap: 90px;
+}
+.doctors-home img {
+  width: 15%;
+  margin: 90px 0;
+}
+/* end doctors home section*/
+
+/*start footer-home section*/
+
+.footer-home {
+  height: 250px;
+  background-color: #0f7b65;
+  border-top-left-radius: 180px;
+  border-top-right-radius: 180px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+
+  padding: 25px 5% 20px;
+}
+
+.footer-info {
+  width: 49%;
+}
+
+.footer-info h2 {
+  color: #fff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer-info p {
+  color: #fff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  line-height: 1.5;
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.footer-info .copyright {
+  margin-top: 65px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.footer-content {
+  width: 49%;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.footer-content h3 {
+  color: #ed7c6a;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  font-weight: lighter;
+  margin-bottom: 20px;
+}
+
+.footer-content ul {
+  list-style: none;
+}
+
+.footer-content ul li {
+  margin-bottom: 12px;
+}
+
+.footer-content ul li a {
+  color: #fff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+}
+
+/*end footer-home section*/
